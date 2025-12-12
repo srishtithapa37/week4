@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "express": "^5.2.1",
+    "index.js": "^0.0.3",
+    "npm": "^11.7.0"
+  }
+}
